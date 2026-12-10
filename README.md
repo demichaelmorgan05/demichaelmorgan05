@@ -19,7 +19,7 @@ A webcam app for the Aggie Source Rack & Food Pantry at NC A&T. A volunteer hold
 
 **Languages:** Python, Java
 **AI / vision:** PyTorch, OpenCV, MediaPipe, open_clip (CLIP / SigLIP), YOLO
-**Apps and tools:** Tkinter, JavaFX, openpyxl (Excel automation), Git
+**Apps and tools:** Tkinter, openpyxl (Excel automation), Git
 
 ## Currently
 
